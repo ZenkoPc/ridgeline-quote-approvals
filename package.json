@@ -1,0 +1,36 @@
+{
+  "name": "ridgeline-quote-approvals",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "process": "tsx scripts/process-drafts.ts",
+    "start": "tsx server.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZenkoPc/ridgeline-quote-approvals.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ZenkoPc/ridgeline-quote-approvals/issues"
+  },
+  "homepage": "https://github.com/ZenkoPc/ridgeline-quote-approvals#readme",
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/supertest": "^7.2.1",
+    "supertest": "^7.3.2",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}

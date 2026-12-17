@@ -1,0 +1,9 @@
+{
+  "specialist_only_max_discount_pct": 15,
+  "vp_discount_threshold_pct": 25,
+  "manager_net_total_threshold": 25000,
+  "min_extraction_confidence": 0.85,
+  "stale_stock_hours": 24,
+  "stale_reporting_export_hours": 36,
+  "duplicate_window_hours": 24
+}
